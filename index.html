@@ -537,17 +537,14 @@
             <h3 class="resume-title">Summary</h3>
             <div class="resume-item pb-0">
               <h4>Salvatore Petrolo</h4>
-              <p><em></em></p>
-              <p><em>AI &amp; Machine Learning Engineer</em></p>
+              <p><em>Machine Learning Engineer</em></p>
               <p style="text-align: justify;">
-                Machine Learning Engineer with a strong software engineering foundation, specializing in developing, fine-tuning,
-                and deploying Large Language Models (<strong>LLMs</strong>) at scale for edge and cloud environments. Skilled in pre-training,
-                supervised fine-tuning (<strong>SFT</strong>), Reinforcement Learning from Human Feedback (<strong>RLHF</strong>), and Reinforcement
-                Learning with Verifiable Rewards (<strong>RLVR</strong>) to enhance model performance and alignment. 
-                Experienced in distributed training, transformer architectures, Retrieval-Augmented Generation (<strong>RAG</strong>) and Computer Vision.
+                Machine Learning Engineer with a strong software engineering background, building production LLM systems and ML infrastructure on AWS.
+                Experience spans model training, fine-tuning and alignment, cloud deployment, and on-device inference optimization,
+                with a focus on model internals and hardware performance.
               </p>
               <ul>
-                <li>Munich, Bavaria, DE</li>
+                <li>Munich, Germany</li>
                 <li>+39 388 7808493</li>
                 <li>toredev@outlook.it</li>
               </ul>
@@ -556,23 +553,34 @@
             <h3 class="resume-title">Education</h3>
             <div class="resume-item">
               <h4>Master's Degree: Artificial Intelligence and Machine Learning</h4>
-              <h5>2020 - 2022</h5>
+              <h5>Sep 2020 - Jul 2022</h5>
               <p><em>University of Calabria, Arcavacata, IT</em></p>
-              <p>Thesis: "Deep Anomaly Detection in ECG Signals to Detect Arrhythmias".</p>
-              <p>Degree Score: 110/110 cum Laude and academic mention.</p>
+              <p>Thesis: <a href="https://github.com/t0re199/DPNET_DEMO">Deep Anomaly Detection in ECG Signals to Detect Arrhythmia</a>, later extended into a co-authored paper in <a href="https://doi.org/10.1016/j.heliyon.2024.e41517"><em>Heliyon</em> (2025)</a>.</p>
+              <p>Degree Score: 110/110 cum Laude.</p>
+              <p>Award: Selected as the best student of the Master's degree program.</p>
             </div>
             <div class="resume-item">
               <h4>Bachelor's Degree: Computer Engineering</h4>
-              <h5>2016 - 2020</h5>
+              <h5>Sep 2016 - Sep 2020</h5>
               <p><em>University of Calabria, Arcavacata, IT</em></p>
-              <p>Thesis: "Object Oriented Data Language: a language for devoloping dynamic data collection web app".</p>
+              <p>Thesis: <a href="https://github.com/t0re199/OODL_DEMO">Implementation of a Language for Developing Dynamic Data Collection Web Applications</a>.</p>
               <p>Degree Score: 110/110 cum Laude.</p>
             </div>
             <div class="resume-item">
-              <h4>High School: Techinical Institute for Computer Science</h4>
+              <h4>High School: Technical Institute for Computer Science</h4>
               <h5>2011 - 2016</h5>
               <p><em>IIS Vibo, Vibo Valentia, IT</em></p>
               <p>Score: 100/100.</p>
+            </div>
+
+            <h3 class="resume-title">Technical Skills</h3>
+            <div class="resume-item">
+              <p><strong>Programming Languages:</strong> Python, Java, Swift, C, C++, CUDA, JavaScript, Assembly, Bash, Zsh.</p>
+              <p><strong>Machine Learning:</strong> PyTorch, TensorFlow, Transformers, vLLM, Llama.cpp, CoreML, MLX, JAX, ONNX.</p>
+              <p><strong>LLMs:</strong> Pre-Training, Distributed Training, SFT, DPO, RLVR, LoRA, Key-Value Caching, Quantization, RAG.</p>
+              <p><strong>Agentic AI:</strong> Multi-Agent Systems, LangChain, LangGraph, LangSmith, Context and Harness Engineering.</p>
+              <p><strong>Tools:</strong> Git, Jira, CI/CD, Jupyter, FastAPI, Flask, AWS, Azure, GCP, MLOps, Docker, Terraform, CDK.</p>
+              <p><strong>Languages:</strong> Italian (Native), English (Advanced), German (Intermediate).</p>
             </div>
           </div>
 
@@ -580,16 +588,16 @@
             <h3 class="resume-title">Professional Experience</h3>
             <div class="resume-item">
               <h4>Machine Learning Engineer</h4>
-              <h5>2023 - Present</h5>
-              <p></p>
-              <p><em>Knowlix GmbH, Munich, Bavaria, DE </em></p>
+              <h5>Feb 2023 - Present</h5>
+              <p><em>Knowlix GmbH, Munich, Germany</em></p>
               <ul>
-                <li style="text-align: justify;"><strong>Improved documents key information extraction accuracy to 99%</strong> by fine-tuning a Vision-Language Model (VLM) to eliminate OCR dependency and enhance document understanding.</li>
-                <li style="text-align: justify;"><strong>Optimized cost, performance, and security of document intelligence workflows</strong> by developing a serverless API with AWS, integrating a model zoo of LLMs on SageMaker, and implementing asynchronous job execution with callback and polling.</li>
-                <li style="text-align: justify;"><strong>Achieved 4x speed-up and 98% accuracy in on-device key information extraction</strong> by fine-tuning a Small Language Model (SLM) and optimizing it for Apple mobile deployment using CoreML.</li>
-                <li style="text-align: justify;"><strong>Increased document summarization relevance and accuracy by 25%</strong> by fine-tuning a Large Language Model (LLM) with Direct Preference Optimization (DPO) to align summaries with user preferences and domain-specific requirements.</li>
-                <li style="text-align: justify;"><strong>Enhanced multilingual classification accuracy by 10%</strong> by conducting transformer encoder pre-training for improved downstream performance.</li>
-                <li style="text-align: justify;"><strong>Built a multi-agent LLM system</strong> that executes ERP actions on behalf of users, leveraging <strong>LangChain</strong> and <strong>MCP</strong> for tool orchestration, and integrating web access, <strong>Mem0-based long-term memory</strong>, and <strong>RAG-based document chat</strong> for context-aware automation.</li>
+                <li style="text-align: justify;">Architected a production multi-agent LLM system that executes ERP actions for users with <strong>LangChain and LangGraph</strong>: a supervisor routing to sub-agents (ERP, web research, documents), with context management and prompt caching; cached <strong>96% of input tokens</strong>, reducing input-token costs by <strong>~90%</strong>.</li>
+                <li style="text-align: justify;">Built an event-driven runtime for background agents on <strong>AWS (SQS, EventBridge)</strong> that react to events and run on schedules, with per-tenant ordering, idempotent delivery and fault-tolerant leases.</li>
+                <li style="text-align: justify;">Designed, implemented, and deployed an <strong>AWS document intelligence API</strong> for OCR, classification, and extraction, routing jobs to <strong>SageMaker and Bedrock</strong> through queue-backed, auto-scaling EC2 workers, with polling and webhook callbacks for asynchronous results.</li>
+                <li style="text-align: justify;">Improved document extraction accuracy from <strong>40% to 98%</strong> by replacing NER with a fine-tuned generative SLM; achieved <strong>4&times; faster on-device inference</strong> through Core ML optimization, explicit KV caching, and document-prefix reuse.</li>
+                <li style="text-align: justify;">Improved document key-information extraction <strong>accuracy to 99%</strong> by fine-tuning a Vision-Language Model (VLM) to eliminate OCR dependency and enhance document understanding.</li>
+                <li style="text-align: justify;">Built a two-stage approval gate for ERP agents combining rule-based checks with an LLM classifier; blocked <strong>100% of unsafe actions</strong> while auto-approving <strong>99.3% of authorized actions</strong> in a <strong>300-decision evaluation across 100 scenarios</strong>.</li>
+                <li style="text-align: justify;">Increased document summarization <strong>relevance and accuracy by 25%</strong> by fine-tuning an LLM with Direct Preference Optimization (DPO) to align summaries with user preferences and domain needs.</li>
               </ul>
             </div>
           </div>
@@ -598,10 +606,10 @@
             <h3 class="resume-title">Acknowledgments</h3>
 
             <div class="resume-item pb-0">
-              <h4>Best Student Award for the 2nd Year Master's program at University of Calabria.</h4>
+              <h4>Best Student Award for the Master's program at University of Calabria.</h4>
               <h5>2022</h5>
               <p>University of Calabria, Arcavacata, IT</p>
-              <p><em>Best Student for the 2nd Year Master's program in Computer Engineering at University of Calabria. <a href="https://www.unical.it/contents/news/view/7001-luniversita-della-calabria-premia-i-migliori-studenti-con-i-fondi-del-5x1000/#:~:text=2023%2012%3A26-,L'Universit%C3%A0%20della%20Calabria%20premia%20i%20migliori,con%20i%20fondi%20del%205x1000&text=Sono%20198%20i%20premi%20assegnati,destinato%20all'Universit%C3%A0%20della%20Calabria.">[link]</a></em></p>
+              <p><em>Selected as the best student of the Master's degree program in Artificial Intelligence and Machine Learning at University of Calabria. <a href="https://www.unical.it/contents/news/view/7001-luniversita-della-calabria-premia-i-migliori-studenti-con-i-fondi-del-5x1000/#:~:text=2023%2012%3A26-,L'Universit%C3%A0%20della%20Calabria%20premia%20i%20migliori,con%20i%20fondi%20del%205x1000&text=Sono%20198%20i%20premi%20assegnati,destinato%20all'Universit%C3%A0%20della%20Calabria.">[link]</a></em></p>
             </div>
             <br>
           </div>
