@@ -10,3 +10,8 @@ function computeAge(birthday=new Date(1997, 4, 29))
     }
     return years
 }
+
+function computeIndustrialExperience(startYear=2023)
+{
+    return new Date().getFullYear() - startYear
+}
